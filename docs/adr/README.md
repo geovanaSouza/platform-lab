@@ -7,6 +7,7 @@ Short, one-page records of decisions made while building this lab. ADRs are writ
 | ADR | Decision |
 | --- | --- |
 | [ADR-001](adr-001-provisioning-kind-and-terraform-eks.md) | Provision local clusters with kind and cloud clusters with Terraform on EKS |
+| [ADR-002](adr-002-image-registry-ghcr-and-ecr.md) | Use GHCR for local clusters and ECR on EKS, with GHCR as fallback on EKS |
 
 ## Writing an ADR
 
