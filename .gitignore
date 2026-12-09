@@ -1,0 +1,27 @@
+# OS / editor
+.DS_Store
+.idea/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.tfvars
+!*.tfvars.example
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+crash.log
+
+# Local cluster artifacts
+kubeconfig*
+.kube/
+
+# Go build and test outputs
+bin/
+dist/
+coverage.out
+*.test
