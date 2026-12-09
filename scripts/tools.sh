@@ -24,8 +24,8 @@ for tool in $tools; do
 
     echo "$tool: adding plugin"
     if ! asdf plugin add "$tool"; then
-        echo "error: $tool in not in the asdf plugin index." >&2
-        echo "add it manually with 'asdf plugin add $tool <git-url>' and rerun.'" >&2
+        echo "error: $tool is not in the asdf plugin index." >&2
+        echo "add it manually with 'asdf plugin add $tool <git-url>' and rerun." >&2
         exit 1
     fi
 done
