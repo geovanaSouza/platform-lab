@@ -1,8 +1,8 @@
-# o11y-platform-lab
+# platform-lab
 
-Lab for building, instrumenting and operating an observability platform.
+Hands-on lab for building and operating a shared platform layer: Kubernetes clusters, GitOps with ArgoCD, and observability. Everything is declarative and versioned, and the same configuration runs locally on kind and on EKS.
 
-Everything is declarative and versioned, and kept generic enough to run both locally and in the cloud.
+The current focus is observability: collecting, storing and querying metrics, logs and traces from workloads running on the platform.
 
 ## Prerequisites
 
