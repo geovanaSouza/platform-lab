@@ -7,6 +7,8 @@ Everything is declarative and versioned, and kept generic enough to run both loc
 ## Prerequisites
 
 - [asdf](https://asdf-vm.com/guide/getting-started.html)
+- [kubectl](https://kubernetes.io/docs/tasks/tools/#kubectl)
+- [docker](https://docs.docker.com/engine/install/)
 
 ## Getting started
 
@@ -30,7 +32,7 @@ The pre-commit hook blocks commits that contain secrets, and `.gitignore` covers
 
 ```sh
 make kind-up
-kubectx kind-prod-a
+kubectx kind-platform
 ```
 
 `make kind-down` deletes the cluster. Cluster configs live in `clusters/kind/`.

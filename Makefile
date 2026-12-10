@@ -1,5 +1,5 @@
 TOOLS := $(shell awk 'NF {print $$1}' .tool-versions)
-CLUSTER ?= prod-a
+CLUSTER ?= platform
 KIND_CONFIG := clusters/kind/$(CLUSTER).yaml
 
 .PHONY: tools tools-check hooks hooks-run kind-up kind-down kind-nodes kind-list
