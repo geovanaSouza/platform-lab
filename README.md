@@ -9,6 +9,7 @@ The current focus is observability: collecting, storing and querying metrics, lo
 - [asdf](https://asdf-vm.com/guide/getting-started.html)
 - [kubectl](https://kubernetes.io/docs/tasks/tools/#kubectl)
 - [docker](https://docs.docker.com/engine/install/)
+- [AWS CLI v2](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html)
 
 ## Getting started
 
@@ -18,7 +19,7 @@ make tools-check
 make hooks
 ```
 
-Tools are listed in `.tool-versions`. Add one there and run `make tools` again.
+Tools are listed in `.tool-versions` and installed via asdf. Add one there and run `make tools` again.
 
 `make hooks` installs the git pre-commit hook, which runs `gitleaks` before every commit. `make hooks-run` scans all tracked files on demand.
 
@@ -44,7 +45,7 @@ kubectx kind-platform
 .pre-commit-config.yaml  # git hooks
 Makefile                 # entry points for tools, hooks and the local cluster
 clusters/kind/           # local cluster configs
-scripts/                 # tooling scripts
+scripts/                 # tooling scripts (tools.sh)
 docs/adr/
   README.md              # index and how to write an ADR
   template.md            # one-page ADR template

@@ -9,6 +9,7 @@ tools:
 
 tools-check:
 	@for t in $(TOOLS); do printf '%-10s ' "$$t"; command -v "$$t" || echo MISSING; done
+	@printf '%-10s ' awscli; aws --version 2>/dev/null || echo MISSING
 	@asdf current
 
 hooks:
